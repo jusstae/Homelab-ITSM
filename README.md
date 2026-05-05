@@ -53,14 +53,15 @@ This project demonstrates hands-on experience with IT Service Management (ITSM) 
 ---
 
 ## Screenshots
+##### Incident Creation
+<img src="./images/IN1-fl3-connections.png" width="600"/>
 
-(Add screenshots here with short captions)
+*Created a new incidents - No one can't access the internet on floor 3.
 
-#### Example:
-- Incident creation screen
-- Ticket lifecycle updates
-- Resolution notes
+##### User Creations
+<img src="./images/user-creations.png" width="600"/>
 
+*Created a new user, and assigned role. 
 
 ## Key Skills Demonstrated
 - Technical Support
