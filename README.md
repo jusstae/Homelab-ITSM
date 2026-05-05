@@ -1,7 +1,7 @@
 # ServiceNow ITSM Lab
-## Overview
 
-This project demonstrates hands-on experience with IT Service Management (ITSM) using a Personal Developer Instance from the ServiceNow platform. The lab focuses on incident management, ticket lifecycle handling, and end-user support workflows.
+## Overview
+This project demonstrates hands-on experience with IT Service Management (ITSM) using a Personal Developer Instance from the ServiceNow platform. The lab focuses on incident management, ticket lifecycle handling, and end-user support workflows. This repository is actively maintained and updated as new configurations, labs, and improvements are implemented.
 
 --- 
 
@@ -39,21 +39,8 @@ This project demonstrates hands-on experience with IT Service Management (ITSM) 
 
 --- 
 
-## Example Scenarios
-#### Scenario 1: Password Reset
-- User unable to log in
-- Reset password and verified access
-- Updated and closed ticket
-
-#### Scenario 2: Network Connectivity Issue
-- User unable to access internet
-- Troubleshot possible causes
-- Documented resolution steps
-
----
-
 ## Screenshots
-##### Incident Creation
+##### Incident Creation (IN1)
 <img src="./images/IN1-fl3-connections.png" width="600"/>
 
 *Created a new incidents - No one can't access the internet on floor 3.
